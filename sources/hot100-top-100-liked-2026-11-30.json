@@ -1,0 +1,2403 @@
+{
+  "source_page": "https://leetcode.cn/studyplan/top-100-liked/",
+  "legacy_page_not_found": "https://leetcode.cn/studyplan/leetcode-hot-100/",
+  "api": "https://leetcode.cn/graphql/ studyPlanV2Detail(planSlug: \"top-100-liked\")",
+  "fetched_at": "2026-11-30T22:45:00+08:00",
+  "plan_name": "LeetCode 热题 100",
+  "plan_slug": "top-100-liked",
+  "total": 100,
+  "problems": [
+    {
+      "group": "哈希",
+      "id": "1",
+      "title": "Two Sum",
+      "title_cn": "两数之和",
+      "slug": "two-sum",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ]
+      ]
+    },
+    {
+      "group": "哈希",
+      "id": "49",
+      "title": "Group Anagrams",
+      "title_cn": "字母异位词分组",
+      "slug": "group-anagrams",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ]
+      ]
+    },
+    {
+      "group": "哈希",
+      "id": "128",
+      "title": "Longest Consecutive Sequence",
+      "title_cn": "最长连续序列",
+      "slug": "longest-consecutive-sequence",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "union-find",
+          "Union Find"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ]
+      ]
+    },
+    {
+      "group": "双指针",
+      "id": "283",
+      "title": "Move Zeroes",
+      "title_cn": "移动零",
+      "slug": "move-zeroes",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ]
+      ]
+    },
+    {
+      "group": "双指针",
+      "id": "11",
+      "title": "Container With Most Water",
+      "title_cn": "盛最多水的容器",
+      "slug": "container-with-most-water",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "greedy",
+          "Greedy"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ]
+      ]
+    },
+    {
+      "group": "双指针",
+      "id": "15",
+      "title": "3Sum",
+      "title_cn": "三数之和",
+      "slug": "3sum",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ]
+      ]
+    },
+    {
+      "group": "双指针",
+      "id": "42",
+      "title": "Trapping Rain Water",
+      "title_cn": "接雨水",
+      "slug": "trapping-rain-water",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "monotonic-stack",
+          "Monotonic Stack"
+        ]
+      ]
+    },
+    {
+      "group": "滑动窗口",
+      "id": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "title_cn": "无重复字符的最长子串",
+      "slug": "longest-substring-without-repeating-characters",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "sliding-window",
+          "Sliding Window"
+        ]
+      ]
+    },
+    {
+      "group": "滑动窗口",
+      "id": "438",
+      "title": "Find All Anagrams in a String",
+      "title_cn": "找到字符串中所有字母异位词",
+      "slug": "find-all-anagrams-in-a-string",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "sliding-window",
+          "Sliding Window"
+        ]
+      ]
+    },
+    {
+      "group": "子串",
+      "id": "560",
+      "title": "Subarray Sum Equals K",
+      "title_cn": "和为 K 的子数组",
+      "slug": "subarray-sum-equals-k",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "prefix-sum",
+          "Prefix Sum"
+        ]
+      ]
+    },
+    {
+      "group": "子串",
+      "id": "239",
+      "title": "Sliding Window Maximum",
+      "title_cn": "滑动窗口最大值",
+      "slug": "sliding-window-maximum",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "queue",
+          "Queue"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "sliding-window",
+          "Sliding Window"
+        ],
+        [
+          "monotonic-queue",
+          "Monotonic Queue"
+        ],
+        [
+          "heap-priority-queue",
+          "Heap (Priority Queue)"
+        ],
+        [
+          "range-minimum-maximum-query",
+          "区间最值查询"
+        ]
+      ]
+    },
+    {
+      "group": "子串",
+      "id": "76",
+      "title": "Minimum Window Substring",
+      "title_cn": "最小覆盖子串",
+      "slug": "minimum-window-substring",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "sliding-window",
+          "Sliding Window"
+        ]
+      ]
+    },
+    {
+      "group": "普通数组",
+      "id": "53",
+      "title": "Maximum Subarray",
+      "title_cn": "最大子数组和",
+      "slug": "maximum-subarray",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "普通数组",
+      "id": "56",
+      "title": "Merge Intervals",
+      "title_cn": "合并区间",
+      "slug": "merge-intervals",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ],
+        [
+          "quicksort",
+          "快速排序"
+        ]
+      ]
+    },
+    {
+      "group": "普通数组",
+      "id": "189",
+      "title": "Rotate Array",
+      "title_cn": "轮转数组",
+      "slug": "rotate-array",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "math",
+          "Math"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ]
+      ]
+    },
+    {
+      "group": "普通数组",
+      "id": "238",
+      "title": "Product of Array Except Self",
+      "title_cn": "除了自身以外数组的乘积",
+      "slug": "product-of-array-except-self",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "prefix-sum",
+          "Prefix Sum"
+        ]
+      ]
+    },
+    {
+      "group": "普通数组",
+      "id": "41",
+      "title": "First Missing Positive",
+      "title_cn": "缺失的第一个正数",
+      "slug": "first-missing-positive",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ]
+      ]
+    },
+    {
+      "group": "矩阵",
+      "id": "73",
+      "title": "Set Matrix Zeroes",
+      "title_cn": "矩阵置零",
+      "slug": "set-matrix-zeroes",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "矩阵",
+      "id": "54",
+      "title": "Spiral Matrix",
+      "title_cn": "螺旋矩阵",
+      "slug": "spiral-matrix",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ],
+        [
+          "simulation",
+          "Simulation"
+        ]
+      ]
+    },
+    {
+      "group": "矩阵",
+      "id": "48",
+      "title": "Rotate Image",
+      "title_cn": "旋转图像",
+      "slug": "rotate-image",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "math",
+          "Math"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "矩阵",
+      "id": "240",
+      "title": "Search a 2D Matrix II",
+      "title_cn": "搜索二维矩阵 II",
+      "slug": "search-a-2d-matrix-ii",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "160",
+      "title": "Intersection of Two Linked Lists",
+      "title_cn": "相交链表",
+      "slug": "intersection-of-two-linked-lists",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "206",
+      "title": "Reverse Linked List",
+      "title_cn": "反转链表",
+      "slug": "reverse-linked-list",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "recursion",
+          "Recursion"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "234",
+      "title": "Palindrome Linked List",
+      "title_cn": "回文链表",
+      "slug": "palindrome-linked-list",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "recursion",
+          "Recursion"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "141",
+      "title": "Linked List Cycle",
+      "title_cn": "环形链表",
+      "slug": "linked-list-cycle",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "floyds-cycle-finding-algorithm",
+          "Floyd 判圈算法"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "142",
+      "title": "Linked List Cycle II",
+      "title_cn": "环形链表 II",
+      "slug": "linked-list-cycle-ii",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "floyds-cycle-finding-algorithm",
+          "Floyd 判圈算法"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "21",
+      "title": "Merge Two Sorted Lists",
+      "title_cn": "合并两个有序链表",
+      "slug": "merge-two-sorted-lists",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "recursion",
+          "Recursion"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "2",
+      "title": "Add Two Numbers",
+      "title_cn": "两数相加",
+      "slug": "add-two-numbers",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "recursion",
+          "Recursion"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "math",
+          "Math"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "19",
+      "title": "Remove Nth Node From End of List",
+      "title_cn": "删除链表的倒数第 N 个结点",
+      "slug": "remove-nth-node-from-end-of-list",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "24",
+      "title": "Swap Nodes in Pairs",
+      "title_cn": "两两交换链表中的节点",
+      "slug": "swap-nodes-in-pairs",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "recursion",
+          "Recursion"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "25",
+      "title": "Reverse Nodes in k-Group",
+      "title_cn": "K 个一组翻转链表",
+      "slug": "reverse-nodes-in-k-group",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "recursion",
+          "Recursion"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "138",
+      "title": "Copy List with Random Pointer",
+      "title_cn": "随机链表的复制",
+      "slug": "copy-list-with-random-pointer",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "148",
+      "title": "Sort List",
+      "title_cn": "排序链表",
+      "slug": "sort-list",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ],
+        [
+          "merge-sort",
+          "Merge Sort"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "23",
+      "title": "Merge k Sorted Lists",
+      "title_cn": "合并 K 个升序链表",
+      "slug": "merge-k-sorted-lists",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "heap-priority-queue",
+          "Heap (Priority Queue)"
+        ],
+        [
+          "merge-sort",
+          "Merge Sort"
+        ],
+        [
+          "tournament-sort",
+          "锦标赛排序"
+        ]
+      ]
+    },
+    {
+      "group": "链表",
+      "id": "146",
+      "title": "LRU Cache",
+      "title_cn": "LRU 缓存",
+      "slug": "lru-cache",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "design",
+          "Design"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "doubly-linked-list",
+          "Doubly-Linked List"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "title_cn": "二叉树的中序遍历",
+      "slug": "binary-tree-inorder-traversal",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "104",
+      "title": "Maximum Depth of Binary Tree",
+      "title_cn": "二叉树的最大深度",
+      "slug": "maximum-depth-of-binary-tree",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "226",
+      "title": "Invert Binary Tree",
+      "title_cn": "翻转二叉树",
+      "slug": "invert-binary-tree",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "101",
+      "title": "Symmetric Tree",
+      "title_cn": "对称二叉树",
+      "slug": "symmetric-tree",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "543",
+      "title": "Diameter of Binary Tree",
+      "title_cn": "二叉树的直径",
+      "slug": "diameter-of-binary-tree",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ],
+        [
+          "dp-on-trees",
+          "树形 DP"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "102",
+      "title": "Binary Tree Level Order Traversal",
+      "title_cn": "二叉树的层序遍历",
+      "slug": "binary-tree-level-order-traversal",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "108",
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "title_cn": "将有序数组转换为二叉搜索树",
+      "slug": "convert-sorted-array-to-binary-search-tree",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "binary-search-tree",
+          "Binary Search Tree"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "98",
+      "title": "Validate Binary Search Tree",
+      "title_cn": "验证二叉搜索树",
+      "slug": "validate-binary-search-tree",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "binary-search-tree",
+          "Binary Search Tree"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "230",
+      "title": "Kth Smallest Element in a BST",
+      "title_cn": "二叉搜索树中第 K 小的元素",
+      "slug": "kth-smallest-element-in-a-bst",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "binary-search-tree",
+          "Binary Search Tree"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "199",
+      "title": "Binary Tree Right Side View",
+      "title_cn": "二叉树的右视图",
+      "slug": "binary-tree-right-side-view",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "114",
+      "title": "Flatten Binary Tree to Linked List",
+      "title_cn": "二叉树展开为链表",
+      "slug": "flatten-binary-tree-to-linked-list",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "linked-list",
+          "Linked List"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "title_cn": "从前序与中序遍历序列构造二叉树",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "437",
+      "title": "Path Sum III",
+      "title_cn": "路径总和 III",
+      "slug": "path-sum-iii",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "236",
+      "title": "Lowest Common Ancestor of a Binary Tree",
+      "title_cn": "二叉树的最近公共祖先",
+      "slug": "lowest-common-ancestor-of-a-binary-tree",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ],
+        [
+          "lowest-common-ancestor",
+          "最近公共祖先"
+        ],
+        [
+          "binary-lifting",
+          "Binary Lifting"
+        ]
+      ]
+    },
+    {
+      "group": "二叉树",
+      "id": "124",
+      "title": "Binary Tree Maximum Path Sum",
+      "title_cn": "二叉树中的最大路径和",
+      "slug": "binary-tree-maximum-path-sum",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "tree",
+          "Tree"
+        ],
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "binary-tree",
+          "Binary Tree"
+        ],
+        [
+          "dp-on-trees",
+          "树形 DP"
+        ]
+      ]
+    },
+    {
+      "group": "图论",
+      "id": "200",
+      "title": "Number of Islands",
+      "title_cn": "岛屿数量",
+      "slug": "number-of-islands",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "union-find",
+          "Union Find"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "图论",
+      "id": "994",
+      "title": "Rotting Oranges",
+      "title_cn": "腐烂的橘子",
+      "slug": "rotting-oranges",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "图论",
+      "id": "207",
+      "title": "Course Schedule",
+      "title_cn": "课程表",
+      "slug": "course-schedule",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "graph",
+          "Graph"
+        ],
+        [
+          "topological-sort",
+          "Topological Sort"
+        ],
+        [
+          "directed-acyclic-graph",
+          "有向无环图"
+        ]
+      ]
+    },
+    {
+      "group": "图论",
+      "id": "208",
+      "title": "Implement Trie (Prefix Tree)",
+      "title_cn": "实现 Trie (前缀树)",
+      "slug": "implement-trie-prefix-tree",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "design",
+          "Design"
+        ],
+        [
+          "trie",
+          "Trie"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "string",
+          "String"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "46",
+      "title": "Permutations",
+      "title_cn": "全排列",
+      "slug": "permutations",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "78",
+      "title": "Subsets",
+      "title_cn": "子集",
+      "slug": "subsets",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "bit-manipulation",
+          "Bit Manipulation"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "17",
+      "title": "Letter Combinations of a Phone Number",
+      "title_cn": "电话号码的字母组合",
+      "slug": "letter-combinations-of-a-phone-number",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "39",
+      "title": "Combination Sum",
+      "title_cn": "组合总和",
+      "slug": "combination-sum",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "22",
+      "title": "Generate Parentheses",
+      "title_cn": "括号生成",
+      "slug": "generate-parentheses",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "string",
+          "String"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ],
+        [
+          "bracket-sequences",
+          "括号序列"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "79",
+      "title": "Word Search",
+      "title_cn": "单词搜索",
+      "slug": "word-search",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "depth-first-search",
+          "Depth-First Search"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "131",
+      "title": "Palindrome Partitioning",
+      "title_cn": "分割回文串",
+      "slug": "palindrome-partitioning",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "string",
+          "String"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ]
+      ]
+    },
+    {
+      "group": "回溯",
+      "id": "51",
+      "title": "N-Queens",
+      "title_cn": "N 皇后",
+      "slug": "n-queens",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "backtracking",
+          "Backtracking"
+        ],
+        [
+          "algorithm-x",
+          "X 算法"
+        ]
+      ]
+    },
+    {
+      "group": "二分查找",
+      "id": "35",
+      "title": "Search Insert Position",
+      "title_cn": "搜索插入位置",
+      "slug": "search-insert-position",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ]
+      ]
+    },
+    {
+      "group": "二分查找",
+      "id": "74",
+      "title": "Search a 2D Matrix",
+      "title_cn": "搜索二维矩阵",
+      "slug": "search-a-2d-matrix",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "二分查找",
+      "id": "34",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "title_cn": "在排序数组中查找元素的第一个和最后一个位置",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ]
+      ]
+    },
+    {
+      "group": "二分查找",
+      "id": "33",
+      "title": "Search in Rotated Sorted Array",
+      "title_cn": "搜索旋转排序数组",
+      "slug": "search-in-rotated-sorted-array",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ]
+      ]
+    },
+    {
+      "group": "二分查找",
+      "id": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "title_cn": "寻找旋转排序数组中的最小值",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ]
+      ]
+    },
+    {
+      "group": "二分查找",
+      "id": "4",
+      "title": "Median of Two Sorted Arrays",
+      "title_cn": "寻找两个正序数组的中位数",
+      "slug": "median-of-two-sorted-arrays",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ]
+      ]
+    },
+    {
+      "group": "栈",
+      "id": "20",
+      "title": "Valid Parentheses",
+      "title_cn": "有效的括号",
+      "slug": "valid-parentheses",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "bracket-sequences",
+          "括号序列"
+        ]
+      ]
+    },
+    {
+      "group": "栈",
+      "id": "155",
+      "title": "Min Stack",
+      "title_cn": "最小栈",
+      "slug": "min-stack",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "design",
+          "Design"
+        ]
+      ]
+    },
+    {
+      "group": "栈",
+      "id": "394",
+      "title": "Decode String",
+      "title_cn": "字符串解码",
+      "slug": "decode-string",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "recursion",
+          "Recursion"
+        ],
+        [
+          "string",
+          "String"
+        ]
+      ]
+    },
+    {
+      "group": "栈",
+      "id": "739",
+      "title": "Daily Temperatures",
+      "title_cn": "每日温度",
+      "slug": "daily-temperatures",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "monotonic-stack",
+          "Monotonic Stack"
+        ]
+      ]
+    },
+    {
+      "group": "栈",
+      "id": "84",
+      "title": "Largest Rectangle in Histogram",
+      "title_cn": "柱状图中最大的矩形",
+      "slug": "largest-rectangle-in-histogram",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "monotonic-stack",
+          "Monotonic Stack"
+        ],
+        [
+          "range-minimum-maximum-query",
+          "区间最值查询"
+        ]
+      ]
+    },
+    {
+      "group": "堆",
+      "id": "215",
+      "title": "Kth Largest Element in an Array",
+      "title_cn": "数组中的第K个最大元素",
+      "slug": "kth-largest-element-in-an-array",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "quickselect",
+          "Quickselect"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ],
+        [
+          "heap-priority-queue",
+          "Heap (Priority Queue)"
+        ]
+      ]
+    },
+    {
+      "group": "堆",
+      "id": "347",
+      "title": "Top K Frequent Elements",
+      "title_cn": "前 K 个高频元素",
+      "slug": "top-k-frequent-elements",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "bucket-sort",
+          "Bucket Sort"
+        ],
+        [
+          "counting",
+          "Counting"
+        ],
+        [
+          "quickselect",
+          "Quickselect"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ],
+        [
+          "heap-priority-queue",
+          "Heap (Priority Queue)"
+        ]
+      ]
+    },
+    {
+      "group": "堆",
+      "id": "295",
+      "title": "Find Median from Data Stream",
+      "title_cn": "数据流的中位数",
+      "slug": "find-median-from-data-stream",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "design",
+          "Design"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "data-stream",
+          "Data Stream"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ],
+        [
+          "heap-priority-queue",
+          "Heap (Priority Queue)"
+        ]
+      ]
+    },
+    {
+      "group": "贪心算法",
+      "id": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "title_cn": "买卖股票的最佳时机",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "贪心算法",
+      "id": "55",
+      "title": "Jump Game",
+      "title_cn": "跳跃游戏",
+      "slug": "jump-game",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "greedy",
+          "Greedy"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "贪心算法",
+      "id": "45",
+      "title": "Jump Game II",
+      "title_cn": "跳跃游戏 II",
+      "slug": "jump-game-ii",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "greedy",
+          "Greedy"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "贪心算法",
+      "id": "763",
+      "title": "Partition Labels",
+      "title_cn": "划分字母区间",
+      "slug": "partition-labels",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "greedy",
+          "Greedy"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "string",
+          "String"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "70",
+      "title": "Climbing Stairs",
+      "title_cn": "爬楼梯",
+      "slug": "climbing-stairs",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "memoization",
+          "Memoization"
+        ],
+        [
+          "math",
+          "Math"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "118",
+      "title": "Pascal's Triangle",
+      "title_cn": "杨辉三角",
+      "slug": "pascals-triangle",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "198",
+      "title": "House Robber",
+      "title_cn": "打家劫舍",
+      "slug": "house-robber",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "279",
+      "title": "Perfect Squares",
+      "title_cn": "完全平方数",
+      "slug": "perfect-squares",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "math",
+          "Math"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "knapsack-problem",
+          "背包问题"
+        ],
+        [
+          "complete-knapsack",
+          "完全背包"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "322",
+      "title": "Coin Change",
+      "title_cn": "零钱兑换",
+      "slug": "coin-change",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "breadth-first-search",
+          "Breadth-First Search"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "knapsack-problem",
+          "背包问题"
+        ],
+        [
+          "complete-knapsack",
+          "完全背包"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "139",
+      "title": "Word Break",
+      "title_cn": "单词拆分",
+      "slug": "word-break",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "trie",
+          "Trie"
+        ],
+        [
+          "memoization",
+          "Memoization"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "brute-force-search",
+          "Brute-Force Search"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "300",
+      "title": "Longest Increasing Subsequence",
+      "title_cn": "最长递增子序列",
+      "slug": "longest-increasing-subsequence",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "longest-increasing-subsequence",
+          "最长上升子序列"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "152",
+      "title": "Maximum Product Subarray",
+      "title_cn": "乘积最大子数组",
+      "slug": "maximum-product-subarray",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "416",
+      "title": "Partition Equal Subset Sum",
+      "title_cn": "分割等和子集",
+      "slug": "partition-equal-subset-sum",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "knapsack-problem",
+          "背包问题"
+        ],
+        [
+          "0-1-knapsack",
+          "0-1 背包"
+        ]
+      ]
+    },
+    {
+      "group": "动态规划",
+      "id": "32",
+      "title": "Longest Valid Parentheses",
+      "title_cn": "最长有效括号",
+      "slug": "longest-valid-parentheses",
+      "difficulty": "HARD",
+      "tags": [
+        [
+          "stack",
+          "Stack"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "bracket-sequences",
+          "括号序列"
+        ]
+      ]
+    },
+    {
+      "group": "多维动态规划",
+      "id": "62",
+      "title": "Unique Paths",
+      "title_cn": "不同路径",
+      "slug": "unique-paths",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "math",
+          "Math"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "combinatorics",
+          "Combinatorics"
+        ]
+      ]
+    },
+    {
+      "group": "多维动态规划",
+      "id": "64",
+      "title": "Minimum Path Sum",
+      "title_cn": "最小路径和",
+      "slug": "minimum-path-sum",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "matrix",
+          "Matrix"
+        ]
+      ]
+    },
+    {
+      "group": "多维动态规划",
+      "id": "5",
+      "title": "Longest Palindromic Substring",
+      "title_cn": "最长回文子串",
+      "slug": "longest-palindromic-substring",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "string",
+          "String"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "manacher",
+          "Manacher 算法"
+        ]
+      ]
+    },
+    {
+      "group": "多维动态规划",
+      "id": "1143",
+      "title": "Longest Common Subsequence",
+      "title_cn": "最长公共子序列",
+      "slug": "longest-common-subsequence",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "string",
+          "String"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ],
+        [
+          "longest-common-subsequence",
+          "最长公共子序列"
+        ]
+      ]
+    },
+    {
+      "group": "多维动态规划",
+      "id": "72",
+      "title": "Edit Distance",
+      "title_cn": "编辑距离",
+      "slug": "edit-distance",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "string",
+          "String"
+        ],
+        [
+          "dynamic-programming",
+          "Dynamic Programming"
+        ]
+      ]
+    },
+    {
+      "group": "技巧",
+      "id": "136",
+      "title": "Single Number",
+      "title_cn": "只出现一次的数字",
+      "slug": "single-number",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "bit-manipulation",
+          "Bit Manipulation"
+        ],
+        [
+          "array",
+          "Array"
+        ]
+      ]
+    },
+    {
+      "group": "技巧",
+      "id": "169",
+      "title": "Majority Element",
+      "title_cn": "多数元素",
+      "slug": "majority-element",
+      "difficulty": "EASY",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "hash-table",
+          "Hash Table"
+        ],
+        [
+          "divide-and-conquer",
+          "Divide and Conquer"
+        ],
+        [
+          "counting",
+          "Counting"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ],
+        [
+          "boyer-moore-majority-vote-algorithm",
+          "摩尔投票算法"
+        ]
+      ]
+    },
+    {
+      "group": "技巧",
+      "id": "75",
+      "title": "Sort Colors",
+      "title_cn": "颜色分类",
+      "slug": "sort-colors",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "bubble-sort",
+          "冒泡排序"
+        ],
+        [
+          "sorting",
+          "Sorting"
+        ],
+        [
+          "quicksort",
+          "快速排序"
+        ]
+      ]
+    },
+    {
+      "group": "技巧",
+      "id": "31",
+      "title": "Next Permutation",
+      "title_cn": "下一个排列",
+      "slug": "next-permutation",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ]
+      ]
+    },
+    {
+      "group": "技巧",
+      "id": "287",
+      "title": "Find the Duplicate Number",
+      "title_cn": "寻找重复数",
+      "slug": "find-the-duplicate-number",
+      "difficulty": "MEDIUM",
+      "tags": [
+        [
+          "bit-manipulation",
+          "Bit Manipulation"
+        ],
+        [
+          "array",
+          "Array"
+        ],
+        [
+          "two-pointers",
+          "Two Pointers"
+        ],
+        [
+          "binary-search",
+          "Binary Search"
+        ],
+        [
+          "floyds-cycle-finding-algorithm",
+          "Floyd 判圈算法"
+        ],
+        [
+          "pigeonhole-principle",
+          "抽屉原理"
+        ]
+      ]
+    }
+  ]
+}
