@@ -3,7 +3,6 @@ package p0138
 import "testing"
 
 func TestCopyRandomListNil(t *testing.T) {
-	t.Skip("实现 CopyRandomList 后去掉本行，再运行 go test")
 
 	if got := CopyRandomList(nil); got != nil {
 		t.Fatalf("空链表应返回 nil，得到 %#v", got)
@@ -11,7 +10,6 @@ func TestCopyRandomListNil(t *testing.T) {
 }
 
 func TestCopyRandomListBasic(t *testing.T) {
-	t.Skip("实现 CopyRandomList 后去掉本行，再运行 go test")
 
 	n1 := &Node{Val: 1}
 	n2 := &Node{Val: 2}

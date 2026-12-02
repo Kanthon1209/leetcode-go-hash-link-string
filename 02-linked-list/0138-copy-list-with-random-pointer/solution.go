@@ -9,7 +9,15 @@ type Node struct {
 
 // CopyRandomList 深拷贝带随机指针的链表。
 func CopyRandomList(head *Node) *Node {
-	// TODO: 一起做这题时再实现
-	_ = head
-	return nil
+	mp := make(map[*Node]*Node)
+	for cur := head; cur != nil; cur = cur.Next {
+		mp[cur] = &Node{
+			Val: cur.Val,
+		}
+	}
+	for cur := head; cur != nil; cur = cur.Next {
+		mp[cur].Next = mp[cur.Next]
+		mp[cur].Random = mp[cur.Random]
+	}
+	return mp[head]
 }

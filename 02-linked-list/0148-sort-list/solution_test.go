@@ -28,8 +28,6 @@ func toSlice(head *ListNode) []int {
 }
 
 func TestSortList(t *testing.T) {
-	t.Skip("实现 SortList 后去掉本行，再运行 go test")
-
 	cases := []struct {
 		vals []int
 		want []int
