@@ -3,8 +3,6 @@ package p0079
 import "testing"
 
 func TestExist(t *testing.T) {
-	t.Skip("实现 Exist 后去掉本行，再运行 go test")
-
 	board := [][]byte{
 		{'A', 'B', 'C', 'E'},
 		{'S', 'F', 'C', 'S'},
