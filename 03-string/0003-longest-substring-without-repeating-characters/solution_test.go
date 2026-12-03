@@ -3,8 +3,6 @@ package p0003
 import "testing"
 
 func TestLengthOfLongestSubstring(t *testing.T) {
-	t.Skip("实现 LengthOfLongestSubstring 后去掉本行，再运行 go test")
-
 	cases := []struct {
 		s    string
 		want int
