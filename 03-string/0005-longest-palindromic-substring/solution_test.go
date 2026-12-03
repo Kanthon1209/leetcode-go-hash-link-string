@@ -15,7 +15,6 @@ func isPalindrome(s string) bool {
 }
 
 func TestLongestPalindrome(t *testing.T) {
-	t.Skip("实现 LongestPalindrome 后去掉本行，再运行 go test")
 
 	got := LongestPalindrome("babad")
 	if len(got) != 3 || !isPalindrome(got) {
