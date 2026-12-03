@@ -3,8 +3,6 @@ package p0072
 import "testing"
 
 func TestMinDistance(t *testing.T) {
-	t.Skip("实现 MinDistance 后去掉本行，再运行 go test")
-
 	cases := []struct {
 		a, b string
 		want int
