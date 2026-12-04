@@ -3,8 +3,6 @@ package p0139
 import "testing"
 
 func TestWordBreak(t *testing.T) {
-	t.Skip("实现 WordBreak 后去掉本行，再运行 go test")
-
 	cases := []struct {
 		s    string
 		dict []string

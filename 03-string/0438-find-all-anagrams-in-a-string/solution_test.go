@@ -3,12 +3,13 @@ package p0438
 import (
 	"reflect"
 	"sort"
+	"strings"
 	"testing"
 )
 
-func TestFindAnagrams(t *testing.T) {
-	t.Skip("实现 FindAnagrams 后去掉本行，再运行 go test")
+var benchmarkResult []int
 
+func TestFindAnagrams(t *testing.T) {
 	cases := []struct {
 		s, p string
 		want []int
@@ -24,5 +25,15 @@ func TestFindAnagrams(t *testing.T) {
 		if !reflect.DeepEqual(got, want) {
 			t.Errorf("FindAnagrams(%q, %q) = %v, want %v", c.s, c.p, got, want)
 		}
+	}
+}
+
+func BenchmarkFindAnagrams(b *testing.B) {
+	s := strings.Repeat("cbaebabacd", 1000)
+	p := "abc"
+
+	b.ResetTimer()
+	for i := 0; i < b.N; i++ {
+		benchmarkResult = FindAnagrams(s, p)
 	}
 }

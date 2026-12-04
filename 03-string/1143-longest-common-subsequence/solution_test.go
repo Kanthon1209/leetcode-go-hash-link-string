@@ -3,7 +3,6 @@ package p1143
 import "testing"
 
 func TestLongestCommonSubsequence(t *testing.T) {
-	t.Skip("实现 LongestCommonSubsequence 后去掉本行，再运行 go test")
 
 	cases := []struct {
 		a, b string

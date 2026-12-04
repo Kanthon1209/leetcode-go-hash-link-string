@@ -3,7 +3,6 @@ package p0394
 import "testing"
 
 func TestDecodeString(t *testing.T) {
-	t.Skip("实现 DecodeString 后去掉本行，再运行 go test")
 
 	cases := []struct {
 		s, want string

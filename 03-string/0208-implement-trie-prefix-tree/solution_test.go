@@ -3,8 +3,6 @@ package p0208
 import "testing"
 
 func TestTrie(t *testing.T) {
-	t.Skip("实现 Trie 后去掉本行，再运行 go test")
-
 	trie := Constructor()
 	trie.Insert("apple")
 	if !trie.Search("apple") {
