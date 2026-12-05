@@ -1,6 +1,6 @@
-# 哈希表、链表与字符串题目
+# 哈希表、链表、字符串与回溯题目
 
-题目按仓库目录的主要题型分类：`01-hash` 为哈希表，`02-linked-list` 为链表，`03-string` 为字符串。涉及多个题型的题目只归入一个目录，相关标签列于题目表中。清单按难度分为中等题、简单题和困难题。
+题目按仓库目录的主要题型分类：`01-hash` 为哈希表，`02-linked-list` 为链表，`03-string` 为字符串，`04-backtracking` 为回溯。涉及多个题型的题目只归入一个目录，相关标签列于题目表中。清单按难度分为中等题、简单题和困难题。
 
 ## 中等题
 
@@ -27,6 +27,12 @@
 | 148 | 排序链表 / Sort List | 链表 | 链表 | https://leetcode.cn/problems/sort-list/ |
 | 146 | LRU 缓存 / LRU Cache | 哈希表、链表 | 链表 | https://leetcode.cn/problems/lru-cache/ |
 | 114 | 二叉树展开为链表 / Flatten Binary Tree to Linked List | 链表 | 二叉树 | https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/ |
+
+### 04-backtracking 回溯
+
+| 题号 | 题目 | 相关标签 | 官方专题 | 链接 |
+| --- | --- | --- | --- | --- |
+| 51 | N 皇后 / N-Queens | 数组、回溯 | 回溯 | https://leetcode.cn/problems/n-queens/ |
 
 ### 03-string 字符串
 
